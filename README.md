@@ -108,11 +108,3 @@ npm run build
 *   **档案检索与导览**：使用顶部搜索框查找档案（如“大明实录”），系统会自动定位到该档案所在的金匮并展示高亮的最佳寻路路线。点击金匮可在右侧专家面板查阅详细卷宗。
 *   **时间轴穿越**：拖动底部的年份时间轴，体验不同年代档案的动态存续变化。
 *   **文创扫码互动**：点击右上角的“数字文创”按钮，进入文创空间。点击“扫一扫”可调用真实的物理摄像头（需在 `localhost` 或 `https` 环境下访问）扫描文创产品的防伪二维码，实时获取区块链溯源信息。
-
-## 参考文献
-
-编号沿用项目论文。
-
-- **[23]** 国家档案局办公室. 关于推进人工智能在档案行业应用的意见[EB/OL]. (2026-04-08)[2026-12-03]. 导读设计参考其中对档案数据可追溯和人工智能应用结果审核确认的要求。 [国家档案局原文](https://www.saac.gov.cn/daj/tzgg/202604/12aa9fabc60c4dbeab5444f03e78bdb9.shtml)
-- **[28]** 中华典藏. 清实录[EB/OL]. [2026-12-03]. 这是项目档案目录为《满洲实录》条目著录的网页来源。 [《清实录》书单](https://www.diancang.xyz/shudan/qingshilu/)
-- **[29]** HART P E, NILSSON N J, RAPHAEL B. A formal basis for the heuristic determination of minimum cost paths[J]. IEEE Transactions on Systems Science and Cybernetics, 1968, 4(2): 100-107. 这是展厅寻路所用 A* 算法的方法出处。 [IEEE 论文](https://doi.org/10.1109/TSSC.1968.300136)
